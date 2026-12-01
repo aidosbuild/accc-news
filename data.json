@@ -1,10 +1,61 @@
 {
-  "generatedAt": "2026-11-27T13:31:50.713Z",
-  "lastCheckedAt": "2026-11-30T20:41:30.722Z",
+  "generatedAt": "2026-12-01T11:40:25.764Z",
+  "lastCheckedAt": "2026-12-01T11:40:25.764Z",
   "sourceUrl": "https://www.accc.gov.au/news-centre",
   "startYear": 2023,
-  "recordCount": 859,
+  "recordCount": 862,
   "records": [
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/accc-approves-saipem-and-subsea7-merger",
+      "title": "ACCC approves Saipem and Subsea7 merger",
+      "category": "Mergers, Energy",
+      "categories": [
+        "Mergers",
+        "Energy"
+      ],
+      "summary": "The ACCC has approved Saipem S.p.A’s proposed merger with Subsea7 S.A.",
+      "dateISO": "2026-12-01",
+      "dateText": "1 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Update",
+      "permalink": "https://www.accc.gov.au/about-us/news/media-updates/accc-proposes-to-authorise-honeysuckle-health-and-nib-health-funds",
+      "title": "ACCC proposes to authorise Honeysuckle Health and nib health funds",
+      "category": "Competition and Exemptions, Insurance",
+      "categories": [
+        "Competition and Exemptions",
+        "Insurance"
+      ],
+      "summary": "The ACCC has issued a draft determination to re-authorise Honeysuckle Health, nib, and future buying group participants for a further 10 years, and seeks submissions before its final decision.",
+      "dateISO": "2026-12-01",
+      "dateText": "1 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/solar-equipment-supplier-admits-resale-price-maintenance",
+      "title": "Solar equipment supplier admits resale price maintenance",
+      "category": "Compliance and Enforcement, Competition and Exemptions",
+      "categories": [
+        "Compliance and Enforcement",
+        "Competition and Exemptions"
+      ],
+      "summary": "The ACCC has commenced legal proceedings in the Federal Court against Sungrow Australia Group Pty Ltd (Sungrow) and its Country Manager, Gang “Joe” Zhou, for engaging in resale price maintenance when supplying solar inverters.",
+      "dateISO": "2026-12-01",
+      "dateText": "1 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
     {
       "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/think-and-check-before-letting-ai-shop-on-your-behalf",
