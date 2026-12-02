@@ -1,10 +1,76 @@
 {
-  "generatedAt": "2026-12-01T11:40:25.764Z",
-  "lastCheckedAt": "2026-12-01T22:17:15.817Z",
+  "generatedAt": "2026-12-02T05:16:15.391Z",
+  "lastCheckedAt": "2026-12-02T05:16:15.391Z",
   "sourceUrl": "https://www.accc.gov.au/news-centre",
   "startYear": 2023,
-  "recordCount": 862,
+  "recordCount": 866,
   "records": [
+    {
+      "type": "Update",
+      "permalink": "https://www.accc.gov.au/about-us/news/media-updates/accc-consults-on-independent-pricing-mechanism-for-cash-distribution-services",
+      "title": "ACCC consults on Independent Pricing Mechanism for cash distribution services",
+      "category": "Pricing, Banking and Finance",
+      "categories": [
+        "Pricing",
+        "Banking and Finance"
+      ],
+      "summary": "The ACCC is seeking views from banks, retailers and other interested parties on a proposed pricing model for cash distribution services, known as the Independent Pricing Mechanism (IPM).",
+      "dateISO": "2026-12-02",
+      "dateText": "2 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Update",
+      "permalink": "https://www.accc.gov.au/about-us/news/media-updates/accc-grants-interim-authorisation-for-boral-cement-limiteds-fly-ash-arrangement",
+      "title": "ACCC grants interim authorisation for Boral Cement Limited's fly ash arrangement",
+      "category": "Competition and Exemptions",
+      "categories": [
+        "Competition and Exemptions"
+      ],
+      "summary": "The ACCC has granted interim authorisation, with a condition, to Boral Cement Limited to give effect to its Offtake, Operation & Maintenance Agreement with Stanwell Corporation Limited.",
+      "dateISO": "2026-12-02",
+      "dateText": "2 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/gina-cass-gottlieb-reappointed-accc-chair-for-further-five-years",
+      "title": "Gina Cass-Gottlieb reappointed ACCC Chair for further five years",
+      "category": "Compliance and Enforcement, Digital Platforms and Services",
+      "categories": [
+        "Compliance and Enforcement",
+        "Digital Platforms and Services"
+      ],
+      "summary": "Gina Cass-Gottlieb has been reappointed Chair of the ACCC by the Australian Government for a further five years from March 2027.",
+      "dateISO": "2026-12-02",
+      "dateText": "2 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/tabcorp%E2%80%99s-acquisition-of-betmakers-requires-phase-2-review",
+      "title": "Tabcorp’s acquisition of BetMakers requires Phase 2 review",
+      "category": "Mergers",
+      "categories": [
+        "Mergers"
+      ],
+      "summary": "The proposed acquisition by Tabcorp Holdings Limited (Tabcorp) of all the shares in BetMakers Technology Group Limited (BetMakers) could substantially lessen competition and requires an in-depth Phase 2 assessment, the ACCC has decided.",
+      "dateISO": "2026-12-02",
+      "dateText": "2 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
     {
       "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/accc-approves-saipem-and-subsea7-merger",
