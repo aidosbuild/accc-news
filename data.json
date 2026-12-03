@@ -1,10 +1,46 @@
 {
-  "generatedAt": "2026-12-02T05:16:15.391Z",
-  "lastCheckedAt": "2026-12-03T09:40:42.348Z",
+  "generatedAt": "2026-12-03T22:04:02.274Z",
+  "lastCheckedAt": "2026-12-03T22:04:02.274Z",
   "sourceUrl": "https://www.accc.gov.au/news-centre",
   "startYear": 2023,
-  "recordCount": 866,
+  "recordCount": 868,
   "records": [
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/federal-court-finds-jayco-off-road-caravan-ads-were-misleading",
+      "title": "Federal Court finds Jayco 'off-road' caravan ads were misleading",
+      "category": "Advertising and Promotions, Buying and Selling Products and Services, Compliance and Enforcement, Cars and Vehicles",
+      "categories": [
+        "Advertising and Promotions",
+        "Buying and Selling Products and Services",
+        "Compliance and Enforcement",
+        "Cars and Vehicles"
+      ],
+      "summary": "The Federal Court has found that recreational vehicle manufacturer, Jayco Corporation Pty Ltd (Jayco) made false and misleading representations to consumers when advertising certain caravans and camper trailers in ‘off-road’ conditions.",
+      "dateISO": "2026-12-04",
+      "dateText": "4 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/psp-investments%E2%80%99-acquisition-of-aaa-egg-company-requires-phase-2-review",
+      "title": "PSP Investments’ acquisition of AAA Egg Company requires Phase 2 review",
+      "category": "Mergers, Agriculture",
+      "categories": [
+        "Mergers",
+        "Agriculture"
+      ],
+      "summary": "The proposed acquisition of AAA Egg Company by Perlaide Eggs 2 Pty Limited (Perlaide), a wholly owned entity of the Public Sector Pension Investment Board (PSP Investments), could substantially lessen competition and requires an in-depth Phase 2 assessment, the ACCC has decided.",
+      "dateISO": "2026-12-04",
+      "dateText": "4 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
     {
       "type": "Update",
       "permalink": "https://www.accc.gov.au/about-us/news/media-updates/accc-consults-on-independent-pricing-mechanism-for-cash-distribution-services",
@@ -11071,8 +11107,8 @@
     },
     {
       "type": "Media Release",
-      "permalink": "https://www.accc.gov.au/media-release/accc-releases-eight-principles-to-guide-businesses%E2%80%99-environmental-claims",
-      "title": "ACCC releases eight principles to guide businesses’ environmental claims",
+      "permalink": "https://www.accc.gov.au/media-release/accc-releases-eight-principles-to-guide-businesses-environmental-claims",
+      "title": "ACCC releases eight principles to guide businesses' environmental claims",
       "category": "Advertising and Promotions, Buying and Selling Products and Services, Compliance and Enforcement",
       "categories": [
         "Advertising and Promotions",
