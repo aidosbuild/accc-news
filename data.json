@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T22:04:02.274Z",
-  "lastCheckedAt": "2026-12-03T22:04:02.274Z",
+  "generatedAt": "2026-12-04T05:00:34.455Z",
+  "lastCheckedAt": "2026-12-04T05:00:34.455Z",
   "sourceUrl": "https://www.accc.gov.au/news-centre",
   "startYear": 2023,
-  "recordCount": 868,
+  "recordCount": 870,
   "records": [
     {
       "type": "Media Release",
@@ -26,6 +26,24 @@
     },
     {
       "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/ndis-provider-ordered-to-pay-800000-for-misleading-consumers",
+      "title": "NDIS provider ordered to pay $800,000 for misleading consumers",
+      "category": "Advertising and Promotions, Buying and Selling Products and Services, Compliance and Enforcement",
+      "categories": [
+        "Advertising and Promotions",
+        "Buying and Selling Products and Services",
+        "Compliance and Enforcement"
+      ],
+      "summary": "The Federal Court has ordered registered NDIS provider Ausnew Home Care Service Pty Ltd (Ausnew) to pay $800,000 in penalties for making false or misleading representations and engaging in misleading conduct.",
+      "dateISO": "2026-12-04",
+      "dateText": "4 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/psp-investments%E2%80%99-acquisition-of-aaa-egg-company-requires-phase-2-review",
       "title": "PSP Investments’ acquisition of AAA Egg Company requires Phase 2 review",
       "category": "Mergers, Agriculture",
@@ -34,6 +52,25 @@
         "Agriculture"
       ],
       "summary": "The proposed acquisition of AAA Egg Company by Perlaide Eggs 2 Pty Limited (Perlaide), a wholly owned entity of the Public Sector Pension Investment Board (PSP Investments), could substantially lessen competition and requires an in-depth Phase 2 assessment, the ACCC has decided.",
+      "dateISO": "2026-12-04",
+      "dateText": "4 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/woolworths-misled-customers-over-prices-dropped-claims-federal-court-rules",
+      "title": "Woolworths misled customers over 'Prices Dropped' claims, Federal Court rules",
+      "category": "Advertising and Promotions, Buying and Selling Products and Services, Compliance and Enforcement, Food and Groceries",
+      "categories": [
+        "Advertising and Promotions",
+        "Buying and Selling Products and Services",
+        "Compliance and Enforcement",
+        "Food and Groceries"
+      ],
+      "summary": "In today’s decision in the ACCC’s Federal Court case against Woolworths Group Limited (Woolworths) the Court has found that Woolworths made false or misleading representations about certain products on its ‘Prices Dropped’ program, in breach of the Australian Consumer Law.",
       "dateISO": "2026-12-04",
       "dateText": "4 December 2026",
       "year": 2026,
@@ -327,8 +364,8 @@
     },
     {
       "type": "Media Release",
-      "permalink": "https://www.accc.gov.au/media-release/accc-warns-against-misleading-%E2%80%98storewide%E2%80%99-or-%E2%80%98limited-time%E2%80%99-black-friday-sales-claims",
-      "title": "ACCC warns against misleading ‘storewide’ or ‘limited time’ Black Friday sales claims",
+      "permalink": "https://www.accc.gov.au/media-release/accc-warns-against-misleading-storewide-or-limited-time-black-friday-sales-claims",
+      "title": "ACCC warns against misleading 'storewide' or 'limited time' Black Friday sales claims",
       "category": "Advertising and Promotions, Buying and Selling Products and Services, Compliance and Enforcement",
       "categories": [
         "Advertising and Promotions",
