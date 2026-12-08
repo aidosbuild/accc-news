@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T15:15:30.815Z",
-  "lastCheckedAt": "2026-12-08T15:15:30.815Z",
+  "generatedAt": "2026-12-08T19:57:16.362Z",
+  "lastCheckedAt": "2026-12-08T19:57:16.362Z",
   "sourceUrl": "https://www.accc.gov.au/news-centre",
   "startYear": 2023,
-  "recordCount": 860,
+  "recordCount": 870,
   "records": [
     {
       "type": "Media Release",
@@ -1545,6 +1545,173 @@
       "summary": "Franchise operator Venue Smart Pty Ltd, trading as Venue Smart, has paid $59,400 in penalties after the ACCC issued it with 3 infringement notices for separate alleged contraventions of the Franchising Code of Conduct 2024.",
       "dateISO": "2026-08-03",
       "dateText": "3 August 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/accc-approves-heidelberg%E2%80%99s-acquisition-of-maas%E2%80%99s-construction-materials-business-subject-to-conditions-0",
+      "title": "ACCC approves Heidelberg’s acquisition of Maas’s construction materials business subject to conditions",
+      "category": "Mergers",
+      "categories": [
+        "Mergers"
+      ],
+      "summary": "The ACCC has approved Heidelberg Materials Australia Holdings Pty Ltd’s (Heidelberg) acquisition of Maas Group Holdings’ (ASX:MGH) construction materials business, subject to conditions that Heidelberg divest three concrete plants and a quarry across Queensland and New South Wales.",
+      "dateISO": "2026-07-31",
+      "dateText": "31 July 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Update",
+      "permalink": "https://www.accc.gov.au/about-us/news/media-updates/accc-grants-further-interim-authorisation-for-steps-to-establish-joint-venture-for-commercial-cash-distribution",
+      "title": "ACCC grants further interim authorisation for steps to establish joint venture for commercial cash distribution",
+      "category": "Competition and Exemptions",
+      "categories": [
+        "Competition and Exemptions"
+      ],
+      "summary": "On 29 July 2026, the ACCC granted further interim authorisation to Australia and New Zealand Banking Group Ltd, Commonwealth Bank of Australia, National Australia Bank Ltd and National Australia Investment Capital Pty Ltd and Westpac Banking Corporation to take further steps towards a proposed joint venture to supply commercial cash in Australia.",
+      "dateISO": "2026-07-30",
+      "dateText": "30 July 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/australia-post-stamp-price-increase-not-opposed-by-accc",
+      "title": "Australia Post stamp price increase not opposed by ACCC",
+      "category": "Buying and Selling Products and Services, Postal Services, Regulated Infrastructure",
+      "categories": [
+        "Buying and Selling Products and Services",
+        "Postal Services",
+        "Regulated Infrastructure"
+      ],
+      "summary": "The ACCC has not objected to Australia Post’s proposed stamp price increase of 8.8 per cent after finding Australia Post would likely not cover the costs of delivering its reserved letter services, even with the higher stamp price.",
+      "dateISO": "2026-07-29",
+      "dateText": "29 July 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/misleading-and-high-pressure-unsolicited-sales-practices-widespread",
+      "title": "Misleading and high pressure unsolicited sales practices widespread",
+      "category": "Advertising and Promotions, Buying and Selling Products and Services, Compliance and Enforcement",
+      "categories": [
+        "Advertising and Promotions",
+        "Buying and Selling Products and Services",
+        "Compliance and Enforcement"
+      ],
+      "summary": "An ACCC review of door-to-door selling, telemarketing and other unsolicited sales practices has found that businesses are frequently engaging in high pressure sales practices and breaching existing consumer safeguards and consumers are often misled during the sales process.",
+      "dateISO": "2026-07-28",
+      "dateText": "28 July 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/more-low-income-australians-to-benefit-from-low-or-no-fee-bank-accounts",
+      "title": "More low-income Australians to benefit from low or no-fee bank accounts",
+      "category": "Competition and Exemptions, Banking and Finance",
+      "categories": [
+        "Competition and Exemptions",
+        "Banking and Finance"
+      ],
+      "summary": "The ACCC has issued a final determination to authorise Australian banks which are members of the Australian Banking Association to continue working together under the Banking Code of Practice to help more low-income Australians access low-fee and no-fee bank accounts, and to assist farmers during droughts and natural disasters.",
+      "dateISO": "2026-07-27",
+      "dateText": "27 July 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Update",
+      "permalink": "https://www.accc.gov.au/about-us/news/media-updates/accc-proposes-to-authorise-financial-and-cyber-crime-information-sharing-arrangements-in-superannuation-industry",
+      "title": "ACCC proposes to authorise financial and cyber crime information sharing arrangements in superannuation industry",
+      "category": "Competition and Exemptions",
+      "categories": [
+        "Competition and Exemptions"
+      ],
+      "summary": "On 24 July 2026, the ACCC released a draft determination proposing to grant authorisation to the Association of Superannuation Funds Australia Ltd and other specified participants.",
+      "dateISO": "2026-07-24",
+      "dateText": "24 July 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Update",
+      "permalink": "https://www.accc.gov.au/about-us/news/media-updates/accc-proposes-to-grant-authorisation-for-singapore-airlines-and-all-nippon-airways",
+      "title": "ACCC proposes to grant authorisation for Singapore Airlines and All Nippon Airways",
+      "category": "Competition and Exemptions",
+      "categories": [
+        "Competition and Exemptions"
+      ],
+      "summary": "The ACCC has issued a draft determination proposing to grant authorisation for Singapore Airlines and All Nippon Airways to coordinate some aspects of their operations between Australia and Japan, and some other countries, under a Joint Venture Agreement.",
+      "dateISO": "2026-07-24",
+      "dateText": "24 July 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/court-dismisses-accc%E2%80%99s-case-against-magnamail",
+      "title": "Court dismisses ACCC’s case against Magnamail",
+      "category": "Buying and Selling Products and Services, Compliance and Enforcement",
+      "categories": [
+        "Buying and Selling Products and Services",
+        "Compliance and Enforcement"
+      ],
+      "summary": "The Federal Court has dismissed the ACCC’s proceedings against Magnamail Pty Ltd after finding that it did not make false or misleading representations to consumers in its mail order catalogue promotions.",
+      "dateISO": "2026-07-24",
+      "dateText": "24 July 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Update",
+      "permalink": "https://www.accc.gov.au/about-us/news/media-updates/accc-issues-draft-determination-to-google-and-epic-games",
+      "title": "ACCC issues draft determination to Google LLC and Epic Games, Inc.",
+      "category": "Competition and Exemptions",
+      "categories": [
+        "Competition and Exemptions"
+      ],
+      "summary": "On 22 July 2026, the ACCC issued a draft determination proposing to grant authorisation for Google LLC and Epic Games, Inc to give effect to certain terms of a settlement the parties have reached to resolve ongoing litigation between them in Australia.",
+      "dateISO": "2026-07-22",
+      "dateText": "22 July 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/dusk-in-court-over-sale-of-thousands-of-allegedly-non-compliant-button-battery-products",
+      "title": "Dusk in court over sale of thousands of allegedly non-compliant button battery products",
+      "category": "Compliance and Enforcement, Stay Protected",
+      "categories": [
+        "Compliance and Enforcement",
+        "Stay Protected"
+      ],
+      "summary": "The ACCC has commenced Federal Court proceedings against Dusk Australasia Pty Ltd (Dusk) (a wholly-owned subsidiary of Dusk Group Limited, ASX: DSK), alleging it supplied homewares containing button batteries that did not comply with mandatory button battery safety and information standards, in breach of the Australian Consumer Law.",
+      "dateISO": "2026-07-22",
+      "dateText": "22 July 2026",
       "year": 2026,
       "overridden": false,
       "overriddenFields": [],
