@@ -1,10 +1,42 @@
 {
-  "generatedAt": "2026-12-08T19:57:16.362Z",
-  "lastCheckedAt": "2026-12-08T19:57:16.362Z",
+  "generatedAt": "2026-12-09T07:37:00.987Z",
+  "lastCheckedAt": "2026-12-09T07:37:00.987Z",
   "sourceUrl": "https://www.accc.gov.au/news-centre",
   "startYear": 2023,
-  "recordCount": 870,
+  "recordCount": 872,
   "records": [
+    {
+      "type": "Update",
+      "permalink": "https://www.accc.gov.au/about-us/news/media-updates/accc-proposes-to-grant-authorisation-for-mortgage-and-finance-association-of-australias-disciplinary-rules",
+      "title": "ACCC proposes to grant authorisation for Mortgage and Finance Association of Australia's Disciplinary Rules",
+      "category": "Competition and Exemptions",
+      "categories": [
+        "Competition and Exemptions"
+      ],
+      "summary": "On 9 December 2026, the ACCC issued a draft determination proposing to grant authorisation to the Mortgage and Finance Association of Australia to administer and enforce its Disciplinary Rules for 10 years.",
+      "dateISO": "2026-12-09",
+      "dateText": "9 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Update",
+      "permalink": "https://www.accc.gov.au/about-us/news/media-updates/accc-proposes-to-grant-authorisation-for-utilizer-for-energy-collective-bargaining",
+      "title": "ACCC proposes to grant authorisation for Utilizer for energy collective bargaining",
+      "category": "Competition and Exemptions",
+      "categories": [
+        "Competition and Exemptions"
+      ],
+      "summary": "On 9 December 2026, the ACCC issued a draft determination proposing to grant authorisation for Commercial Connections Australia (Utilizer) and its current and future participants to engage in collective procurement conduct for utility services.",
+      "dateISO": "2026-12-09",
+      "dateText": "9 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
     {
       "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/federal-court-finds-jayco-off-road-caravan-ads-were-misleading",
