@@ -1,10 +1,27 @@
 {
-  "generatedAt": "2026-12-09T07:37:00.987Z",
-  "lastCheckedAt": "2026-12-09T17:41:00.929Z",
+  "generatedAt": "2026-12-09T22:59:30.957Z",
+  "lastCheckedAt": "2026-12-09T22:59:30.957Z",
   "sourceUrl": "https://www.accc.gov.au/news-centre",
   "startYear": 2023,
-  "recordCount": 872,
+  "recordCount": 873,
   "records": [
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/domestic-airfares-rose-in-september-with-strong-event-driven-demand",
+      "title": "Domestic airfares rose in September with strong event-driven demand",
+      "category": "Buying and Selling Products and Services, Travel and Airports",
+      "categories": [
+        "Buying and Selling Products and Services",
+        "Travel and Airports"
+      ],
+      "summary": "Major sporting events and school holidays boosted travel demand over the quarter to October, contributing to higher airfares, the ACCC’s latest Domestic Airline Competition report has found.",
+      "dateISO": "2026-12-10",
+      "dateText": "10 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
     {
       "type": "Update",
       "permalink": "https://www.accc.gov.au/about-us/news/media-updates/accc-proposes-to-grant-authorisation-for-mortgage-and-finance-association-of-australias-disciplinary-rules",
