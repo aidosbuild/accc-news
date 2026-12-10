@@ -1,10 +1,26 @@
 {
-  "generatedAt": "2026-12-09T22:59:30.957Z",
-  "lastCheckedAt": "2026-12-09T22:59:30.957Z",
+  "generatedAt": "2026-12-10T11:12:43.660Z",
+  "lastCheckedAt": "2026-12-10T11:12:43.660Z",
   "sourceUrl": "https://www.accc.gov.au/news-centre",
   "startYear": 2023,
-  "recordCount": 873,
+  "recordCount": 875,
   "records": [
+    {
+      "type": "Update",
+      "permalink": "https://www.accc.gov.au/about-us/news/media-updates/accc-authorises-limited-supermarket-cooperation-on-fuel-contingency-planning",
+      "title": "ACCC authorises limited supermarket cooperation on fuel contingency planning",
+      "category": "Competition and Exemptions",
+      "categories": [
+        "Competition and Exemptions"
+      ],
+      "summary": "The ACCC has issued a final determination which allows Woolworths, Coles, Aldi, Metcash and other notified participants to work together in limited ways to prepare for and, if needed, respond to potential fuel-related disruptions to retail supply.",
+      "dateISO": "2026-12-10",
+      "dateText": "10 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
     {
       "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/domestic-airfares-rose-in-september-with-strong-event-driven-demand",
@@ -47,6 +63,20 @@
         "Competition and Exemptions"
       ],
       "summary": "On 9 December 2026, the ACCC issued a draft determination proposing to grant authorisation for Commercial Connections Australia (Utilizer) and its current and future participants to engage in collective procurement conduct for utility services.",
+      "dateISO": "2026-12-09",
+      "dateText": "9 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Update",
+      "permalink": "https://www.accc.gov.au/about-us/news/media-updates/accc-proposes-to-re-authorise-finance-brokers-association-of-australasias-disciplinary-scheme",
+      "title": "ACCC proposes to re-authorise Finance Brokers Association of Australasia's disciplinary scheme",
+      "category": "",
+      "categories": [],
+      "summary": "The ACCC has issued a draft determination proposing to authorise the Finance Brokers Association of Australasia Ltd (FBAA) to continue its disciplinary scheme for 10 more years.",
       "dateISO": "2026-12-09",
       "dateText": "9 December 2026",
       "year": 2026,
