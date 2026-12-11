@@ -1,10 +1,42 @@
 {
-  "generatedAt": "2026-12-10T11:12:43.660Z",
-  "lastCheckedAt": "2026-12-10T19:17:09.410Z",
+  "generatedAt": "2026-12-11T00:56:23.057Z",
+  "lastCheckedAt": "2026-12-11T00:56:23.057Z",
   "sourceUrl": "https://www.accc.gov.au/news-centre",
   "startYear": 2023,
-  "recordCount": 875,
+  "recordCount": 877,
   "records": [
+    {
+      "type": "Update",
+      "permalink": "https://www.accc.gov.au/node/30656/accc-issues-draft-determination-and-interim-authorisation-for-port-macquarie-hastings-council",
+      "title": "ACCC issues draft determination and interim authorisation for Port Macquarie Hastings Council",
+      "category": "Competition and Exemptions",
+      "categories": [
+        "Competition and Exemptions"
+      ],
+      "summary": "ACCC issues draft determination and interim authorisation for a group of New South Wales councils to jointly procure waste collection and processing.",
+      "dateISO": "2026-12-11",
+      "dateText": "11 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/diesel-supply-conduct-investigation-concludes-but-accc-continues-to-closely-monitor-market",
+      "title": "Diesel supply conduct investigation concludes, but ACCC continues to closely monitor market",
+      "category": "Petrol and Fuel",
+      "categories": [
+        "Petrol and Fuel"
+      ],
+      "summary": "The ACCC has concluded its investigation into alleged anti-competitive conduct by four major fuel suppliers, which was sparked by reports in March about reduced availability of diesel for independent wholesalers and distributors in regional and rural Australia.",
+      "dateISO": "2026-12-11",
+      "dateText": "11 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
     {
       "type": "Update",
       "permalink": "https://www.accc.gov.au/about-us/news/media-updates/accc-authorises-limited-supermarket-cooperation-on-fuel-contingency-planning",
