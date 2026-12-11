@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T00:56:23.057Z",
-  "lastCheckedAt": "2026-12-11T00:56:23.057Z",
+  "generatedAt": "2026-12-11T12:00:06.876Z",
+  "lastCheckedAt": "2026-12-11T12:00:06.876Z",
   "sourceUrl": "https://www.accc.gov.au/news-centre",
   "startYear": 2023,
-  "recordCount": 877,
+  "recordCount": 878,
   "records": [
     {
       "type": "Update",
@@ -14,6 +14,22 @@
         "Competition and Exemptions"
       ],
       "summary": "ACCC issues draft determination and interim authorisation for a group of New South Wales councils to jointly procure waste collection and processing.",
+      "dateISO": "2026-12-11",
+      "dateText": "11 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Update",
+      "permalink": "https://www.accc.gov.au/node/30656/accc-proposes-to-re-authorise-provisions-of-agreement-to-support-exchange-of-consumer-credit-information",
+      "title": "ACCC proposes to re-authorise provisions of agreement to support the exchange of consumer credit information",
+      "category": "Competition and Exemptions",
+      "categories": [
+        "Competition and Exemptions"
+      ],
+      "summary": "On 11 December 2026, the ACCC released a draft determination proposing to re-authorise certain provisions of the Principles of Reciprocity and Data Exchange (PRDE).",
       "dateISO": "2026-12-11",
       "dateText": "11 December 2026",
       "year": 2026,
