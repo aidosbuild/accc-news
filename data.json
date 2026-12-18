@@ -1,10 +1,91 @@
 {
-  "generatedAt": "2026-12-11T12:00:06.876Z",
-  "lastCheckedAt": "2026-12-13T23:27:06.556Z",
+  "generatedAt": "2026-12-18T02:03:38.687Z",
+  "lastCheckedAt": "2026-12-18T02:03:38.687Z",
   "sourceUrl": "https://www.accc.gov.au/news-centre",
   "startYear": 2023,
-  "recordCount": 878,
+  "recordCount": 883,
   "records": [
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/fresh-produce-supplier-to-pay-12m-penalty-for-fixing-price-of-aldi-vegetables",
+      "title": "Fresh produce supplier to pay $12m penalty for fixing price of ALDI vegetables",
+      "category": "",
+      "categories": [],
+      "summary": "Fresh produce wholesaler Perfection Fresh has been ordered to pay a $12 million penalty for price fixing while supplying fresh vegetables to ALDI, in a case brought by the ACCC.",
+      "dateISO": "2026-12-18",
+      "dateText": "18 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/port-phillip-sea-pilots-undertakes-to-remove-anti-competitive-provisions-from-agreements",
+      "title": "Port Phillip Sea Pilots undertakes to remove anti-competitive provisions from agreements",
+      "category": "",
+      "categories": [],
+      "summary": "Marine pilotage service provider Port Phillip Sea Pilots Pty Ltd has undertaken to stop relying on restrictive clauses in its contracts with customers, and not include certain clauses going forwards, which it acknowledged had the potential to breach competition laws.",
+      "dateISO": "2026-12-18",
+      "dateText": "18 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/online-food-delivery-is-convenient-but-costs-can-add-up-for-consumers-and-businesses",
+      "title": "Online food delivery is convenient, but costs can add up for consumers and businesses",
+      "category": "Buying and Selling Products and Services, Digital Platforms and Services, Food and Groceries",
+      "categories": [
+        "Buying and Selling Products and Services",
+        "Digital Platforms and Services",
+        "Food and Groceries"
+      ],
+      "summary": "Online food delivery platforms offer convenience, but this convenience comes at a cost.",
+      "dateISO": "2026-12-17",
+      "dateText": "17 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/makita-in-court-over-alleged-product-safety-reporting-failures-involving-serious-injuries",
+      "title": "Makita in court over alleged product safety reporting failures involving serious injuries",
+      "category": "Buying and Selling Products and Services, Stay Protected",
+      "categories": [
+        "Buying and Selling Products and Services",
+        "Stay Protected"
+      ],
+      "summary": "The ACCC has commenced Federal Court proceedings against Makita (Australia) Pty Ltd (Makita) alleging it did not submit mandatory safety reports within the required timeframe for 12 separate incidents involving serious injuries linked to Makita power tools.",
+      "dateISO": "2026-12-15",
+      "dateText": "15 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/stevedore-profits-reach-record-high-despite-spare-capacity",
+      "title": "Stevedore profits reach record high despite spare capacity",
+      "category": "Pricing, Rail, Shipping and Ports",
+      "categories": [
+        "Pricing",
+        "Rail",
+        "Shipping and Ports"
+      ],
+      "summary": "The ACCC is urging the government to consider regulation of container stevedores to address their market power and improve supply chain efficiency, which will benefit consumers and exporters.",
+      "dateISO": "2026-12-15",
+      "dateText": "15 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
     {
       "type": "Update",
       "permalink": "https://www.accc.gov.au/node/30656/accc-issues-draft-determination-and-interim-authorisation-for-port-macquarie-hastings-council",
