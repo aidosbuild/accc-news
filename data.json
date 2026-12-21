@@ -1,10 +1,62 @@
 {
-  "generatedAt": "2026-12-18T02:03:38.687Z",
-  "lastCheckedAt": "2026-12-18T02:03:38.687Z",
+  "generatedAt": "2026-12-21T11:34:36.203Z",
+  "lastCheckedAt": "2026-12-21T11:34:36.203Z",
   "sourceUrl": "https://www.accc.gov.au/news-centre",
   "startYear": 2023,
-  "recordCount": 883,
+  "recordCount": 886,
   "records": [
+    {
+      "type": "Update",
+      "permalink": "https://www.accc.gov.au/node/30656/accc-authorises-banking-association-to-explore-ways-to-preserve-access-to-banking-in-regional-areas",
+      "title": "ACCC authorises banking association to explore ways to preserve access to banking in regional areas",
+      "category": "Competition and Exemptions, Banking and Finance",
+      "categories": [
+        "Competition and Exemptions",
+        "Banking and Finance"
+      ],
+      "summary": "The ACCC has granted interim authorisation to the Australian Banking Association to explore ways to preserve access to banking services in regional areas, including regional banking hubs.",
+      "dateISO": "2026-12-18",
+      "dateText": "18 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Update",
+      "permalink": "https://www.accc.gov.au/node/30656/accc-grants-interim-authorisation-to-the-australian-banking-association-to-support-cash-in-transit-measures",
+      "title": "ACCC grants interim authorisation to the Australian Banking Association to support cash-in-transit measures",
+      "category": "Competition and Exemptions, Banking and Finance",
+      "categories": [
+        "Competition and Exemptions",
+        "Banking and Finance"
+      ],
+      "summary": "The ACCC has granted interim authorisation to the Australian Banking Association and other industry stakeholders to support cash-in-transit measures.",
+      "dateISO": "2026-12-18",
+      "dateText": "18 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/express-online-training-to-pay-12m-in-penalties-and-reimburse-students",
+      "title": "Express Online Training to pay $12m in penalties and reimburse students",
+      "category": "Advertising and Promotions, Buying and Selling Products and Services, Compliance and Enforcement",
+      "categories": [
+        "Advertising and Promotions",
+        "Buying and Selling Products and Services",
+        "Compliance and Enforcement"
+      ],
+      "summary": "The Federal Court has ordered RSA Express Pty Ltd (trading as Express Online Training) to pay $12 million in penalties for making false or misleading representations and engaging in misleading or deceptive conduct, in relation to its online courses for responsible service of alcohol (RSA) and construction industry induction (White Card).",
+      "dateISO": "2026-12-18",
+      "dateText": "18 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
     {
       "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/fresh-produce-supplier-to-pay-12m-penalty-for-fixing-price-of-aldi-vegetables",
@@ -72,11 +124,12 @@
       "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/stevedore-profits-reach-record-high-despite-spare-capacity",
       "title": "Stevedore profits reach record high despite spare capacity",
-      "category": "Pricing, Rail, Shipping and Ports",
+      "category": "Pricing, Rail, Shipping and Ports, Regulated Infrastructure",
       "categories": [
         "Pricing",
         "Rail",
-        "Shipping and Ports"
+        "Shipping and Ports",
+        "Regulated Infrastructure"
       ],
       "summary": "The ACCC is urging the government to consider regulation of container stevedores to address their market power and improve supply chain efficiency, which will benefit consumers and exporters.",
       "dateISO": "2026-12-15",
@@ -860,9 +913,10 @@
       "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/more-gas-contracted-under-long-term-agreements-as-prices-remain-stable",
       "title": "More gas contracted under long-term agreements as prices remain stable",
-      "category": "Energy",
+      "category": "Energy, Regulated Infrastructure",
       "categories": [
-        "Energy"
+        "Energy",
+        "Regulated Infrastructure"
       ],
       "summary": "Gas buyers on Australia’s east coast contracted 51 petajoules (PJ) of gas in the first half of this year for supply in 2027, which is more than double the volume contracted in the first half of last year.",
       "dateISO": "2026-10-09",
@@ -1979,9 +2033,10 @@
       "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/east-coast-gas-market-to-be-well-supplied-in-q4-2026-but-more-investment-needed-to-meet-long-term-demand",
       "title": "East coast gas market to be well supplied in Q4 2026, but more investment needed to meet long-term demand",
-      "category": "Energy",
+      "category": "Energy, Regulated Infrastructure",
       "categories": [
-        "Energy"
+        "Energy",
+        "Regulated Infrastructure"
       ],
       "summary": "Wholesale gas on Australia’s east coast is expected to be well supplied in quarter 4 of 2026 (October to December 2026), but further investment is needed to meet long-term demand, the ACCC's latest Gas Inquiry report reveals.",
       "dateISO": "2026-07-10",
@@ -1995,9 +2050,10 @@
       "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/growing-home-battery-uptake-delivering-lower-electricity-bills-but-consumer-protections-needed",
       "title": "Growing home battery uptake delivering lower electricity bills, but consumer protections needed",
-      "category": "Energy",
+      "category": "Energy, Regulated Infrastructure",
       "categories": [
-        "Energy"
+        "Energy",
+        "Regulated Infrastructure"
       ],
       "summary": "Home battery uptake continues to surge with more than 400,000 batteries installed across Australia in past 12 months, but energy specific consumer protection reforms are needed to address a range of emerging issues, the ACCC’s latest Electricity Market Inquiry report reveals.",
       "dateISO": "2026-07-10",
@@ -2076,9 +2132,10 @@
       "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/new-bans-on-water-market-manipulation-and-insider-trading-now-in-force",
       "title": "New bans on water market manipulation and insider trading now in force",
-      "category": "Agriculture",
+      "category": "Agriculture, Regulated Infrastructure",
       "categories": [
-        "Agriculture"
+        "Agriculture",
+        "Regulated Infrastructure"
       ],
       "summary": "New laws now require water markets decisions to be announced and ban market manipulation and insider trading in Murray-Darling Basin water markets.",
       "dateISO": "2026-07-03",
@@ -2459,8 +2516,9 @@
       "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/households-receive-consistent-broadband-speeds-on-fixed-line-and-wireless-plans",
       "title": "Households receive consistent broadband speeds on fixed-line and wireless plans",
-      "category": "Telecommunications and Internet",
+      "category": "Regulated Infrastructure, Telecommunications and Internet",
       "categories": [
+        "Regulated Infrastructure",
         "Telecommunications and Internet"
       ],
       "summary": "Australian households with fixed-line (not wireless or satellite) NBN connections received on average 99.4 per cent of their internet plan’s download speed during the peak evening period when network demand is highest, the ACCC’s latest Measuring Broadband Australia report finds.",
@@ -2795,11 +2853,11 @@
       "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/accc-consults-on-view-not-to-oppose-australia-post-stamp-price-increase",
       "title": "ACCC consults on view not to oppose Australia Post stamp price increase",
-      "category": "Buying and Selling Products and Services, Pricing, Postal Services",
+      "category": "Pricing, Postal Services, Regulated Infrastructure",
       "categories": [
-        "Buying and Selling Products and Services",
         "Pricing",
-        "Postal Services"
+        "Postal Services",
+        "Regulated Infrastructure"
       ],
       "summary": "The ACCC is seeking feedback from businesses and consumers on its preliminary view not to object to Australia Post’s proposed stamp price increase of 8.8 per cent from mid-to late-2026.",
       "dateISO": "2026-05-25",
@@ -6705,9 +6763,10 @@
       "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/basin-irrigation-operator-cadell-admits-to-breaching-the-water-charge-rules",
       "title": "Basin irrigation operator, Cadell, admits to breaching the Water Charge Rules",
-      "category": "Compliance and Enforcement",
+      "category": "Compliance and Enforcement, Regulated Infrastructure",
       "categories": [
-        "Compliance and Enforcement"
+        "Compliance and Enforcement",
+        "Regulated Infrastructure"
       ],
       "summary": "The ACCC has accepted a court enforceable undertaking from Murray-Darling Basin irrigation infrastructure operator, Cadell Construction Joint Water Supply Scheme Inc (Cadell), after it admitted to breaching the Water Charge Rules.",
       "dateISO": "2025-03-13",
@@ -10340,9 +10399,10 @@
       "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/accc-will-not-object-to-australia-post-price-increase",
       "title": "ACCC will not object to Australia Post price increase",
-      "category": "Postal Services",
+      "category": "Postal Services, Regulated Infrastructure",
       "categories": [
-        "Postal Services"
+        "Postal Services",
+        "Regulated Infrastructure"
       ],
       "summary": "The ACCC does not object to Australia Post’s proposed price increase for its reserved ordinary letter service.",
       "dateISO": "2024-03-18",
@@ -10407,9 +10467,10 @@
       "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/accc-extends-wholesale-price-controls-to-superfast-fixed-line-broadband-networks",
       "title": "ACCC extends wholesale price controls to superfast fixed-line broadband networks",
-      "category": "Postal Services",
+      "category": "Regulated Infrastructure, Telecommunications and Internet",
       "categories": [
-        "Postal Services"
+        "Regulated Infrastructure",
+        "Telecommunications and Internet"
       ],
       "summary": "Australians on broadband plans provided by non-NBN fixed-line networks should benefit from more stable pricing and greater competition between retailers, following the ACCC’s decision to make a final wholesale access determination for the declared superfast broadband access service (SBAS).",
       "dateISO": "2024-03-12",
@@ -10888,11 +10949,12 @@
     },
     {
       "type": "Media Release",
-      "permalink": "https://www.accc.gov.au/media-release/accc-consults-on-australia-post%E2%80%99s-proposed-stamp-price-increase",
-      "title": "ACCC consults on Australia Post’s proposed stamp price increase",
-      "category": "Postal Services",
+      "permalink": "https://www.accc.gov.au/media-release/accc-consults-on-australia-posts-proposed-stamp-price-increase-0",
+      "title": "ACCC consults on Australia Post's proposed stamp price increase",
+      "category": "Postal Services, Regulated Infrastructure",
       "categories": [
-        "Postal Services"
+        "Postal Services",
+        "Regulated Infrastructure"
       ],
       "summary": "The ACCC is seeking stakeholder feedback on its preliminary view that it will not object to Australia Post’s proposal to increase the price of its reserved ordinary letter service by 25 per cent.",
       "dateISO": "2024-01-25",
@@ -11337,10 +11399,11 @@
       "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/stevedoring-industry-profits-remain-elevated-as-competition-concerns-emerge",
       "title": "Stevedoring industry profits remain elevated as competition concerns emerge",
-      "category": "Rail, Shipping and Ports",
+      "category": "Rail, Shipping and Ports, Regulated Infrastructure",
       "categories": [
         "Rail",
-        "Shipping and Ports"
+        "Shipping and Ports",
+        "Regulated Infrastructure"
       ],
       "summary": "The operating profit margin of Australia’s container stevedoring industry increased to 24.9 per cent in 2022-23, continuing a trend of rising profit margins since a low of 5.8 per cent in 2018-19, the ACCC’s Container Stevedoring Monitoring Report 2022-23 shows.",
       "dateISO": "2023-12-13",
@@ -12397,9 +12460,10 @@
       "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/accc-calls-for-views-on-australia-posts-proposed-price-increase",
       "title": "ACCC calls for views on Australia Post's proposed price increase",
-      "category": "Postal Services",
+      "category": "Postal Services, Regulated Infrastructure",
       "categories": [
-        "Postal Services"
+        "Postal Services",
+        "Regulated Infrastructure"
       ],
       "summary": "The ACCC is seeking views on Australia Post’s draft proposal to increase its basic postage rate.",
       "dateISO": "2023-09-05",
