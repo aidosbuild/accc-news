@@ -13,6 +13,9 @@
 //  - Bounded: items are date-sorted (newest first) but the endpoint WRAPS past
 //    the end (page 400 still returns 24 cards), so we stop when a page yields
 //    no new URLs, or when we reach items older than START_YEAR.
+//  - Full text: each media release's own page is read once for its body text
+//    (`bodyText`), newest first, a batch per run. A refused page never fails the
+//    run or loses text already stored; it is tried again next run.
 //
 // Usage:  node scripts/scrape.mjs
 // Exit codes: 0 = success (data written or unchanged), 1 = aborted (old data kept).
@@ -64,7 +67,20 @@ const BROWSER_HEADERS = {
   Referer: NEWS_CENTRE_URL,
 };
 
+// The same browser, opening a page rather than making an XHR (used for the
+// releases' own pages).
+const PAGE_HEADERS = {
+  ...BROWSER_HEADERS,
+  Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+  "Sec-Fetch-Dest": "document",
+  "Sec-Fetch-Mode": "navigate",
+  "Upgrade-Insecure-Requests": "1",
+};
+delete PAGE_HEADERS["X-Requested-With"];
+
 const REQUEST_DELAY_MS = 400; // be polite between requests
+const BODY_PER_RUN = Number(process.env.BODY_PER_RUN || 60); // release pages read per run
+const BODY_MAX_REFUSALS = 5; // refusals in a row before leaving the rest for next run
 const MAX_PAGES = 200; // safety cap on pagination (endpoint wraps forever)
 const MIN_RECORDS = 1; // a sane scrape returns at least this many
 const MAX_DROP_RATIO = 0.2; // abort if record count drops > 20% vs last good
@@ -295,6 +311,77 @@ function parseCards(html) {
 }
 
 // ---------------------------------------------------------------------------
+// Full text of media releases
+// ---------------------------------------------------------------------------
+
+// Most releases keep their text in the first field; "alert" style ones (e.g.
+// the Black Friday warnings) use the second.
+const BODY_FIELDS =
+  ".field--name-field-acccgov-body, .field--name-field-acccgov-alert-content";
+
+/**
+ * A release page's body text: its paragraphs, headings and list items, one per
+ * line. "" when the release has no body text. Throws when the page isn't a
+ * release at all (e.g. a firewall page), so it is tried again next run.
+ */
+export function parseBodyText(html) {
+  const $ = load(html);
+  const body = $(BODY_FIELDS).first();
+  if (!body.length && !$(".field--name-field-accc-news-published-date").length) {
+    throw new Error("not a release page");
+  }
+  const blocks = "p, h2, h3, h4, h5, h6, li, tr";
+  const lines = [];
+  body.find(blocks).each((_, el) => {
+    const block = $(el);
+    // Outermost blocks only, so a paragraph inside a list item isn't repeated.
+    if (block.parentsUntil(body, blocks).length) return;
+    block.find(`${blocks}, td, th, br`).before(" "); // keep nested items' words apart
+    const text = clean(block.text());
+    if (text) lines.push(text);
+  });
+  return lines.length ? lines.join("\n") : clean(body.text());
+}
+
+/**
+ * Fill `bodyText` on media releases: text already stored is kept, then up to
+ * BODY_PER_RUN pages are read, newest first. null = not read yet.
+ */
+async function addBodyText(listing, previous) {
+  const stored = new Map(
+    (previous?.records || [])
+      .filter((r) => typeof r.bodyText === "string")
+      .map((r) => [r.permalink, r.bodyText])
+  );
+  for (const r of listing) r.bodyText = stored.get(r.permalink) ?? null;
+
+  const releases = listing.filter((r) => r.type === "Media Release");
+  const missing = releases.filter((r) => r.bodyText === null);
+  let read = 0;
+  let refusedInARow = 0;
+  for (const r of missing.slice(0, BODY_PER_RUN)) {
+    try {
+      const res = await fetch(r.permalink, { headers: PAGE_HEADERS, redirect: "follow" });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      r.bodyText = parseBodyText(await res.text());
+      read++;
+      refusedInARow = 0;
+    } catch (err) {
+      console.warn(`  full text not read (${err.message}): ${r.permalink}`);
+      if (++refusedInARow >= BODY_MAX_REFUSALS) {
+        console.warn(`  ${BODY_MAX_REFUSALS} refusals in a row — leaving the rest for the next run.`);
+        break;
+      }
+    }
+    await sleep(REQUEST_DELAY_MS);
+  }
+  console.log(
+    `Full text: read ${read} release(s) this run; ` +
+      `${missing.length - read} of ${releases.length} still to read.`
+  );
+}
+
+// ---------------------------------------------------------------------------
 // Overrides layer
 // ---------------------------------------------------------------------------
 
@@ -483,7 +570,10 @@ async function main() {
     }
   }
 
-  // 6. Write on every run so the site shows a fresh "last checked" heartbeat,
+  // 6. Full text of the media releases (only once the scrape is known good).
+  await addBodyText(listing, previous);
+
+  // 7. Write on every run so the site shows a fresh "last checked" heartbeat,
   //    but keep `generatedAt` pinned to the last time the DATA actually changed
   //    (that drives the "Data as at" line). This way the page visibly proves it
   //    ran today, even on quiet news days when nothing new was published.
@@ -500,10 +590,13 @@ async function main() {
     overridden: r.overridden,
     overriddenFields: r.overriddenFields,
     notes: r.notes || "",
+    bodyText: r.bodyText,
   }));
 
   const now = new Date().toISOString();
-  const signature = (recs) => JSON.stringify(recs.map((x) => ({ ...x })));
+  // bodyText is left out: filling in older releases' text isn't news, so it
+  // mustn't move "Data as at".
+  const signature = (recs) => JSON.stringify(recs.map(({ bodyText, ...x }) => x));
   const recordsChanged =
     !previous?.records || signature(previous.records) !== signature(records);
   // generatedAt only moves when the records change; otherwise carry the old one.
@@ -529,8 +622,11 @@ async function main() {
   console.log(`Wrote data.json with ${records.length} records.`);
 }
 
-main().catch((err) => {
-  console.error("SCRAPE FAILED:", err.message);
-  console.error("Last good data.json has been kept unchanged.");
-  process.exit(1);
-});
+// Run only when started directly, so tests can import parseBodyText.
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  main().catch((err) => {
+    console.error("SCRAPE FAILED:", err.message);
+    console.error("Last good data.json has been kept unchanged.");
+    process.exit(1);
+  });
+}

@@ -50,6 +50,10 @@ One table with four columns:
 - **Category** — the ACCC topic for the item.
 - **Title** — hyperlinked to the ACCC article (opens in a new tab).
 
+`data.json` also holds each media release's full text (`bodyText`, not shown in
+the table). It is read from the release's own page, newest first, 60 a run;
+`null` means not read yet, and a refused page is tried again next run.
+
 Above it, clickable summary stat cards: a headline total, plus **Type**,
 **Year** and **Category** breakdowns. Clicking a stat filters the table.
 Multiple selections combine (same card = OR, across cards = AND) and stack with
