@@ -1,10 +1,24 @@
 {
-  "generatedAt": "2026-12-22T03:46:50.060Z",
-  "lastCheckedAt": "2026-12-22T03:46:50.060Z",
+  "generatedAt": "2026-12-22T11:02:10.380Z",
+  "lastCheckedAt": "2026-12-22T11:02:10.380Z",
   "sourceUrl": "https://www.accc.gov.au/news-centre",
   "startYear": 2023,
-  "recordCount": 887,
+  "recordCount": 888,
   "records": [
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/australian-competition-tribunal-decides-coles%E2%80%99-acquisition-of-a-supermarket-and-liquor-site-lease-in-kalgoorlie-may-proceed",
+      "title": "Australian Competition Tribunal decides Coles’ acquisition of a supermarket and liquor site lease in Kalgoorlie may proceed",
+      "category": "",
+      "categories": [],
+      "summary": "The Australian Competition Tribunal has decided that Coles Supermarkets Australia Pty Ltd (Coles) may put into effect its proposed acquisition of a leasehold interest in a new supermarket and liquor site in Kalgoorlie-Boulder, Western Australia.",
+      "dateISO": "2026-12-22",
+      "dateText": "22 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
     {
       "type": "Media Release",
       "permalink": "https://www.accc.gov.au/media-release/freedom-furniture-pays-penalties-for-allegedly-misleading-claims-about-its-sales",
