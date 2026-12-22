@@ -1,10 +1,28 @@
 {
-  "generatedAt": "2026-12-21T11:34:36.203Z",
-  "lastCheckedAt": "2026-12-21T17:27:26.644Z",
+  "generatedAt": "2026-12-22T03:46:50.060Z",
+  "lastCheckedAt": "2026-12-22T03:46:50.060Z",
   "sourceUrl": "https://www.accc.gov.au/news-centre",
   "startYear": 2023,
-  "recordCount": 886,
+  "recordCount": 887,
   "records": [
+    {
+      "type": "Media Release",
+      "permalink": "https://www.accc.gov.au/media-release/freedom-furniture-pays-penalties-for-allegedly-misleading-claims-about-its-sales",
+      "title": "Freedom Furniture pays penalties for allegedly misleading claims about its sales",
+      "category": "Buying and Selling Products and Services, Compliance and Enforcement, Pricing",
+      "categories": [
+        "Buying and Selling Products and Services",
+        "Compliance and Enforcement",
+        "Pricing"
+      ],
+      "summary": "Freedom Furniture has paid $39,600 in penalties after the ACCC issued it with two infringement notices for making allegedly misleading claims about the duration of its sales.",
+      "dateISO": "2026-12-22",
+      "dateText": "22 December 2026",
+      "year": 2026,
+      "overridden": false,
+      "overriddenFields": [],
+      "notes": ""
+    },
     {
       "type": "Update",
       "permalink": "https://www.accc.gov.au/node/30656/accc-authorises-banking-association-to-explore-ways-to-preserve-access-to-banking-in-regional-areas",
